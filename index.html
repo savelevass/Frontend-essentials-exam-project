@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>FRAM</title>
+         <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <!--navigation-->
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>FRAM</h1>
+                <p>Home delivery from your local farms</p>
+            </section>
+
+            <section class="shop-selection">
+                <h2>Shop out seasonal selection</h2>
+                <p>Updated every week</p>
+                <img src="shop_selection.png" 
+                alt="A photo of fresh vegetables in a basket" 
+                class="shop-selection_image">
+                <p>New produce is added continuously as time goes by and the seasons change.</p>
+                <a href="products.html" class="button-red">Browse our selection</a>
+            </section>
+
+            <section class="ask-us">
+                <h2>Ask us about anything</h2>
+                <p>All your questions answered</p>
+                <img src="go_to_chat.png" 
+                alt="A photo of a person in the fields"
+                class="ask-us-image">
+                <p>New produce is added continuously as time goes by and the seasons change.</p>
+                <a href="chat.html" class="button-red">Go to chat</a>
+            </section>
+
+            <section class="how-it-works">
+                <h2>This is how it works</h2>
+
+                <h3>Order groceries</h3>
+                <p>Fram is a circular service that ensures your kitchen is always stocked with the essentials you need. Browse our seasonal selection, choose your items, and place your order online.</p>
+                <a href="products.html" class="text-link">See our stock here</a>
+
+                <h3>Receive your order</h3>
+                <p>Once your order arrives, unpack the produce and store it however it works best for you. Hold onto the containers—they’re yours to keep until your next order.</p>
+
+                <h3>Scan & reorder</h3>
+                <p>Fram is a circular service that ensures your kitchen is always stocked with the essentials you need. Browse our seasonal selection, choose your items, and place your order online.</p>
+
+                <h3>Swap & reuse</h3>
+                <p>When we deliver your new order, simply leave your empty containers outside. We’ll pick them up, clean them thoroughly, and reuse them for future deliveries.</p>
+                
+            </section>
+
+            <section class="popular-produce">
+                <h2>Popular produce</h2>
+
+                <div>
+                    <img src="oats.png" 
+                    alt="a photo of oats"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Oats</p>
+                    <p>48 kr / kg</p>
+                    <p class="weight">1kg</p>
+                </div>
+
+                <div>
+                    <img src="onions.png"
+                    alt="a photo of onions"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Red onions</p>
+                    <p>36 kr / kg</p>
+                    <p class="weight">0,5kg</p>
+                </div>
+
+                <div>
+                    <img src="garlic.png"
+                    alt="a photo of garlic"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Garlic</p>
+                    <p>48 kr / kg</p>
+                    <p class="weight">0,2kg</p>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <p>FRAM</p>
+            <h2>Stay updated</h2>
+            <p>Sign up for our newsletter to be the first to know about new produce or other exciting news!</p>
+            <form action="/subscribe" method="POST" class="newsletter-form">
+                <div class="form-field">
+                    <label for="first-name">First name</label>
+                    <input 
+                    type="text" 
+                    id="first-name" 
+                    name="first_name" 
+                    placeholder="First name" 
+                    required
+                    >
+                </div>
+                
+                <div class="form-field">
+                    <label for="email">Email adress</label>
+                    <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="Email adress" 
+                    required
+                    >
+                </div>
+
+                <button type="submit" class="btn-send">Send</button>
+
+            </form>
+
+        </footer>
+
+    </body>
+
+
+</html>
