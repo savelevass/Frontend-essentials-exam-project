@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FRAM/Products</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <!--navigation-->
+        </header>
+
+        <main>
+
+            <section class="products">
+                <h2>Produce</h2>
+                <p>Explore our selection of seasonal produce, sourced directly from local farms to ensure peak freshness and quality. Every item is chosen with care, supporting sustainable practices and bringing the best of the harvest to your table</p>
+
+                <div>
+                    <img src="oats.png" 
+                    alt="a photo of oats"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Oats</p>
+                    <p>48 kr / kg</p>
+                    <p class="weight">1 kg</p>
+                </div>
+
+                <div>
+                    <img src="onions.png"
+                    alt="a photo of onions"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Red onions</p>
+                    <p>36 kr / kg</p>
+                    <p class="weight">0,5 kg</p>
+                </div>
+
+                <div>
+                    <img src="garlic.png"
+                    alt="a photo of garlic"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Garlic</p>
+                    <p>48 kr / kg</p>
+                    <p class="weight">0,2 kg</p>
+                </div>
+
+                <div>
+                    <img src="carrots.png"
+                    alt="a photo of carrots"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Carrots</p>
+                    <p>36 kr / kg</p>
+                    <p class="weight">1 kg</p>
+                </div>
+
+                <div>
+                    <img src="potatoes.png"
+                    alt="a photo of potatoes"
+                    class="popular-produce_image">
+                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <p>Potatoes</p>
+                    <p>48 kr / kg</p>
+                    <p class="weight">1 kg</p>
+                </div>
+
+            </section>
+
+            <section class="map">
+                <h2>see our partnering farms</h2>
+                <!--map API-->
+            </section>
+
+            <footer>
+
+            <p>FRAM</p>
+            <h2>Stay updated</h2>
+            <p>Sign up for our newsletter to be the first to know about new produce or other exciting news!</p>
+            <form action="/subscribe" method="POST" class="newsletter-form">
+                <div class="form-field">
+                    <label for="first-name">First name</label>
+                    <input 
+                    type="text" 
+                    id="first-name" 
+                    name="first_name" 
+                    placeholder="First name" 
+                    required
+                    >
+                </div>
+                
+                <div class="form-field">
+                    <label for="email">Email adress</label>
+                    <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="Email adress" 
+                    required
+                    >
+                </div>
+
+                <button type="submit" class="btn-send">Send</button>
+
+            </form>
+
+        </footer>
+
+        </main>
+    </body>
+
+</html>
