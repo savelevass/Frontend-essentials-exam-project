@@ -122,3 +122,118 @@ header {
     background-color: #008F51;
 }
 
+/*accessibility helpers*/
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    z-index: 1000;
+    padding: 10px 16px;
+    background-color: #008F51;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+/*slide-out meny*/
+
+.main-nav[hidden] {
+    display: none;
+}
+
+.main-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 440px;
+    height: 891px;
+    max-height: 100vh;
+    z-index: 200;
+    background-color: #008F51;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main-meny-header {
+    height: 68px;
+    padding: 16px 32px;
+    border-bottom: 1px solid #0B0A08;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-meny-btn {
+    background: none;
+    font-size: 24px;
+    color: #0B0A08;
+    cursor: pointer;
+    padding: 0;
+}
+
+.close-meny-btn:hover {
+    opacity: 0.4;
+}
+
+.main-meny-links {
+    list-style-type: none;
+    margin: 0;
+    gap: 10px;
+    padding-top: 128px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-meny-links a,
+.main-meny-checkout {
+    text-decoration: none;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #0B0A08;
+}
+
+.main-meny-links a:hover,
+.main-meny-checkout:hover {
+    text-decoration: underline;
+}
+
+.main-meny-checkout {
+    text-align: center;
+    padding-bottom: 64px;
+}
+
+/*buttons*/
+
+.button-red {
+    display: block;
+    width: 100%;
+    max-width: 464px;
+    background-color: #CB1D0B;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 16px; 
+    border-radius: 8px;
+
+.button-red:hover {
+    background-color: #A60F00;
+}
+
+/*hero-section*/
+
