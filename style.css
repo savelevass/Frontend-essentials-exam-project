@@ -79,3 +79,46 @@ h3 {
     font-weight: 300;
     font-size: 48px;
 }
+
+/*navigation*/
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 72px;
+    background-color: #F7F2DE;
+    border-bottom: 1px solid #0B0A08;
+    padding: 16px 42px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    color: #0B0A08;
+    padding: 0;
+    cursor: pointer;
+}
+
+.cart {
+    background-color: #28BD6D;
+    color: #0B0A08;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px 10px;
+    gap: 10px;
+    border-radius: 50px;
+    width: 47px;
+    text-align: center;
+}
+
+.cart:hover {
+    background-color: #008F51;
+}
+
