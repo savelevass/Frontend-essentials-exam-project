@@ -34,4 +34,40 @@
             </nav>
         </header>
 
+        <main>
+
+            <img src="hero_image.png"
+            alt="A photo pf a green valley with blue sky and white clouds"
+            class="hero-image">
+
+            <section class="chat-container">
+
+                <div id="chat-message" class="chat-message">
+                    <div class="chat-message bot message">
+                        <span class="chat-sender">FRAM</span>
+                        <p class="chat-bot-message">What can I help you with today?</p>
+                    </div>
+                </div>
+
+                <form id="chat-form" class="chat-form">
+
+                    <label for="chat-input" class="visually-hidden">Your question</label>
+                    <textarea
+                     id="chat-input"
+                     name="message"
+                     placeholder="Ask us about our products or farms..." required>
+                    </textarea>
+
+                    <button type="submit" id="chat-submit-btn" class="chat-submiy-btn" aria-label="Send message">↑</button>
+
+                </form>
+
+            </section>
+
+        </main>
+
+        <script src="script.js"></script>
+
     </body>
+
+</html>
