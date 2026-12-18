@@ -4,17 +4,19 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>FRAM/Products</title>
+        <link rel="stylesheet" href="https://unpkg.com" crossorigin="">
         <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
         <header>
             <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
             <span aria-hidden="true">☰</span>
             </button>
 
             <a href="index.html" class="logo">FRAM</a>
-            <a href="products.html" class="cart" aria-label="Shopping busket">0</a>
+            <a href="checkout.html" class="cart" aria-label="Shopping basket, 0 items">0</a>
             
             <nav id="main-nav" class="main-nav" aria-label="Main navigation" hidden>
                 
@@ -24,7 +26,7 @@
                 </div>
 
                 <ul class="main-meny-links">
-                    <li><a href="products.html">PRODUCTS</a></li>
+                    <li><a href="products.html" aria-current="page">PRODUCTS</a></li>
                     <li><a href="chat.html">CHAT</a></li>
                 </ul>
 
@@ -33,72 +35,87 @@
             </nav>
         </header>
 
-        <main>
+        <main id="main-content">
 
             <section class="products">
-                <h2>Produce</h2>
-                <p>Explore our selection of seasonal produce, sourced directly from local farms to ensure peak freshness and quality. Every item is chosen with care, supporting sustainable practices and bringing the best of the harvest to your table</p>
+                <h1 class="produce-page">Produce</h1>
+                <p>Explore our selection of seasonal produce, sourced directly from local farms to ensure peak freshness and quality. Every item is chosen with care, supporting sustainable practices and bringing the best of the harvest to your table.</p>
 
-                <div>
+                <article class="product-card">
                     <img src="oats.png" 
                     alt="a photo of oats"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add oats to basket">Add to basket ↑</button>
                     <p>Oats</p>
                     <p>48 kr / kg</p>
                     <p class="weight">1 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="onions.png"
                     alt="a photo of onions"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add onions to basket">Add to basket ↑</button>
                     <p>Red onions</p>
                     <p>36 kr / kg</p>
                     <p class="weight">0,5 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="garlic.png"
                     alt="a photo of garlic"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add garlic to basket">Add to basket ↑</button>
                     <p>Garlic</p>
                     <p>48 kr / kg</p>
                     <p class="weight">0,2 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="carrots.png"
                     alt="a photo of carrots"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add carrots to basket">Add to basket ↑</button>
                     <p>Carrots</p>
                     <p>36 kr / kg</p>
                     <p class="weight">1 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="potatoes.png"
                     alt="a photo of potatoes"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add potatoes to basket">Add to basket ↑</button>
                     <p>Potatoes</p>
                     <p>48 kr / kg</p>
                     <p class="weight">1 kg</p>
-                </div>
+                </article>
 
             </section>
 
             <section class="map">
-                <h2>see our partnering farms</h2>
-                <!--map API-->
+                <h2>See our partnering farms</h2>
+                <p id="map-status" class="map-status" role="status" aria-live="polite"></p>
+                <div id="farm-map"
+                class="farm-map"
+                role="region"
+                aria-label="Interactive map of FRAM partnering farms"
+                tabindex="0"
+                ></div>
+
+                <details class="farms-list">
+                    <summary>View partnering farms as a text list</summary>
+                    <ul>
+                        <li>
+                            <strong>Braastad gaard</strong> -Oppdalslinna 242, 2740 Roa, Norway
+                        </li>
+                    </ul>
+                </details>
             </section>
 
         </main>
 
-        <footer>
+        <footer aria-label="site-footer">
 
             <p>FRAM</p>
             <h2>Stay updated</h2>
@@ -121,16 +138,19 @@
                     type="email" 
                     id="email" 
                     name="email" 
-                    placeholder="Email adress" 
+                    placeholder="Email address" 
                     required
                     >
                 </div>
 
                 <button type="submit" class="btn-send">Send</button>
-
+                <p class="form-status" role="status" aria-live="polite"></p>
             </form>
 
         </footer>
+        
+        <script src="https://unpkg.com" crossorigin=""></script>
+        <script src="script.js"></script>
 
     </body>
 

@@ -9,18 +9,19 @@
     </head>
 
     <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
         <header>
             <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
             <span aria-hidden="true">☰</span>
             </button>
 
             <a href="index.html" class="logo">FRAM</a>
-            <a href="products.html" class="cart" aria-label="Shopping busket">0</a>
+            <a href="checkout.html" class="cart" aria-label="Shopping basket 0 items">0</a>
             
             <nav id="main-nav" class="main-nav" aria-label="Main navigation" hidden>
                 
                 <div class="main-meny-header">
-                    <button type="button" class="close-meny-btn" aria-label="Close menu">x</button>
+                    <button type="button" class="close-meny-btn" aria-label="Close menu">×</button>
                     <a href="index.html" class="logo">FRAM</a>
                 </div>
 
@@ -34,10 +35,10 @@
             </nav>
         </header>
 
-        <main>
+        <main id="main content">
             <section class="hero">
                 <img src="hero_image.png"
-                alt="A photo pf a green valley with blue sky and white clouds"
+                alt="A photo of a green valley with blue sky and white clouds"
                 class="hero-image">
                 <h1>FRAM</h1>
                 <p>Home delivery from your local farms</p>
@@ -84,41 +85,41 @@
             <section class="popular-produce">
                 <h2>Popular produce</h2>
 
-                <div>
+                <article class="product-card">
                     <img src="oats.png" 
                     alt="a photo of oats"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add oats to basket">Add to basket ↑</button>
                     <p>Oats</p>
                     <p>48 kr / kg</p>
                     <p class="weight">1 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="onions.png"
                     alt="a photo of onions"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add onions to basket">Add to basket ↑</button>
                     <p>Red onions</p>
                     <p>36 kr / kg</p>
                     <p class="weight">0,5 kg</p>
-                </div>
+                </article>
 
-                <div>
+                <article class="product-card">
                     <img src="garlic.png"
                     alt="a photo of garlic"
                     class="popular-produce_image">
-                    <button type="button" class="add-to-basket">Add to basket ↑</button>
+                    <button type="button" class="add-to-basket" aria-label="Add garlic to basket">Add to basket ↑</button>
                     <p>Garlic</p>
                     <p>48 kr / kg</p>
                     <p class="weight">0,2 kg</p>
-                </div>
+                </article>
 
             </section>
 
         </main>
 
-        <footer>
+        <footer aria-label="Site footer">
 
             <p>FRAM</p>
             <h2>Stay updated</h2>
@@ -141,7 +142,7 @@
                     type="email" 
                     id="email" 
                     name="email" 
-                    placeholder="Email adress" 
+                    placeholder="Email address" 
                     required
                     >
                 </div>

@@ -9,13 +9,14 @@
     </head>
 
     <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
         <header>
             <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
             <span aria-hidden="true">☰</span>
             </button>
 
             <a href="index.html" class="logo">FRAM</a>
-            <a href="products.html" class="cart" aria-label="Shopping busket">0</a>
+            <a href="checkout.html" class="cart" aria-label="Shopping basket, 0 items">0</a>
             
             <nav id="main-nav" class="main-nav" aria-label="Main navigation" hidden>
                 
@@ -26,7 +27,7 @@
 
                 <ul class="main-meny-links">
                     <li><a href="products.html">PRODUCTS</a></li>
-                    <li><a href="chat.html">CHAT</a></li>
+                    <li><a href="chat.html" aria-current="page">CHAT</a></li>
                 </ul>
 
                 <a href="checkout.html" class="main-meny-checkout">CHECKOUT</a>
@@ -37,13 +38,15 @@
         <main>
 
             <img src="hero_image.png"
-            alt="A photo pf a green valley with blue sky and white clouds"
+            alt="A photo of a green valley with blue sky and white clouds"
             class="hero-image">
 
-            <section class="chat-container">
+            <section class="chat-container"  aria-labelledby="chat-heading">
 
-                <div id="chat-message" class="chat-message">
-                    <div class="chat-message bot message">
+                <h1 id="chat-heading" class="visually-hidden">Chat with FRAM</h1>
+
+                <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+                    <div class="chat-message bot-message">
                         <span class="chat-sender">FRAM</span>
                         <p class="chat-bot-message">What can I help you with today?</p>
                     </div>
@@ -55,10 +58,9 @@
                     <textarea
                      id="chat-input"
                      name="message"
-                     placeholder="Ask us about our products or farms..." required>
-                    </textarea>
+                     placeholder="Ask us about our products or farms..." required></textarea>
 
-                    <button type="submit" id="chat-submit-btn" class="chat-submiy-btn" aria-label="Send message">↑</button>
+                    <button type="submit" id="chat-submit-btn" class="chat-submit-btn" aria-label="Send message">↑</button>
 
                 </form>
 
