@@ -2,13 +2,16 @@
 <html lang="en">
 
     <head>
-         <meta charset="UTF-8">
-         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-         <title>FRAM/Chat</title>
-         <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FRAM/Chat</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
     </head>
 
-    <body>
+    <body class="chat-page">
         <a href="#main-content" class="skip-link">Skip to main content</a>
         <header>
             <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
@@ -21,7 +24,7 @@
             <nav id="main-nav" class="main-nav" aria-label="Main navigation" hidden>
                 
                 <div class="main-meny-header">
-                    <button type="button" class="close-meny-btn" aria-label="Close menu">x</button>
+                    <button type="button" class="close-meny-btn" aria-label="Close menu">×</button>
                     <a href="index.html" class="logo">FRAM</a>
                 </div>
 
@@ -35,7 +38,7 @@
             </nav>
         </header>
 
-        <main>
+        <main id="main-content">
 
             <img src="hero_image.png"
             alt="A photo of a green valley with blue sky and white clouds"

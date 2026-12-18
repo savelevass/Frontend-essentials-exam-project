@@ -1,0 +1,81 @@
+/*main styles shared across pages*/
+
+* { box-sizing: border-box;}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FFFFFF;
+    margin: 0;
+}
+
+/*typography*/
+
+body {
+    font-family: "Arimo", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #0B0A08;
+}
+
+.logo {
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 1;
+    text-decoration: none;
+    color: #0B0A08;
+}
+
+.hero h1 {
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 300;
+    font-size: 200px;
+    line-height: 1;
+    color: #FFFFFF;
+}
+
+.hero p{
+    font-size: 36px;
+    font-weight: 400px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+h1, h2 {
+    font-size: 36px;
+    font-weight: 400;
+    text-transform: uppercase; 
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.section-subtitle {
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.product-name, .product-price {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.weight {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #49484B;
+}
+
+.footer-logo {
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 300;
+    font-size: 48px;
+}

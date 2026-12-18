@@ -2,10 +2,13 @@
 <html lang="en">
 
     <head>
-         <meta charset="UTF-8">
-         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-         <title>FRAM</title>
-         <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FRAM</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
@@ -35,7 +38,7 @@
             </nav>
         </header>
 
-        <main id="main content">
+        <main id="main-content">
             <section class="hero">
                 <img src="hero_image.png"
                 alt="A photo of a green valley with blue sky and white clouds"
@@ -44,25 +47,27 @@
                 <p>Home delivery from your local farms</p>
             </section>
 
-            <section class="shop-selection">
-                <h2>Shop our seasonal selection</h2>
-                <p>Updated every week</p>
-                <img src="shop_selection.png" 
-                alt="A photo of fresh vegetables in a basket" 
-                class="shop-selection_image">
-                <p>New produce is added continuously as time goes by and the seasons change.</p>
-                <a href="products.html" class="button-red">Browse our selection</a>
-            </section>
+            <div class="promo-grid">
+                <section class="shop-selection">
+                    <h2>Shop our seasonal selection</h2>
+                    <p  class="section-subtitle">Updated every week</p>
+                    <img src="shop_selection.png" 
+                    alt="A photo of fresh vegetables in a basket" 
+                    class="shop-selection_image">
+                    <p>New produce is added continuously as time goes by and the seasons change.</p>
+                    <a href="products.html" class="button-red">Browse our selection</a>
+                </section>
 
-            <section class="ask-us">
-                <h2>Ask us about anything</h2>
-                <p>All your questions answered</p>
-                <img src="go_to_chat.png" 
-                alt="A photo of a person in the fields"
-                class="ask-us-image">
-                <p>New produce is added continuously as time goes by and the seasons change.</p>
-                <a href="chat.html" class="button-red">Go to chat</a>
-            </section>
+                <section class="ask-us">
+                    <h2>Ask us about anything</h2>
+                    <p  class="section-subtitle">All your questions answered</p>
+                    <img src="go_to_chat.png" 
+                    alt="A photo of a person in the fields"
+                    class="ask-us-image">
+                    <p>New produce is added continuously as time goes by and the seasons change.</p>
+                    <a href="chat.html" class="button-red">Go to chat</a>
+                </section>
+            </div>
 
             <section class="how-it-works">
                 <h2>This is how it works</h2>
@@ -85,35 +90,37 @@
             <section class="popular-produce">
                 <h2>Popular produce</h2>
 
-                <article class="product-card">
-                    <img src="oats.png" 
-                    alt="a photo of oats"
-                    class="popular-produce_image">
-                    <button type="button" class="add-to-basket" aria-label="Add oats to basket">Add to basket ↑</button>
-                    <p>Oats</p>
-                    <p>48 kr / kg</p>
-                    <p class="weight">1 kg</p>
-                </article>
+                <div class="popular-produce-list">
+                    <article class="product-card">
+                        <img src="oats.png" 
+                        alt="a photo of oats"
+                        class="popular-produce_image">
+                        <button type="button" class="add-to-basket" aria-label="Add oats to basket">Add to basket ↑</button>
+                        <p class="product-name">Oats</p>
+                        <p class="product-price">48 kr / kg</p>
+                        <p class="weight">1 kg</p>
+                    </article>
 
-                <article class="product-card">
-                    <img src="onions.png"
-                    alt="a photo of onions"
-                    class="popular-produce_image">
-                    <button type="button" class="add-to-basket" aria-label="Add onions to basket">Add to basket ↑</button>
-                    <p>Red onions</p>
-                    <p>36 kr / kg</p>
-                    <p class="weight">0,5 kg</p>
-                </article>
+                    <article class="product-card">
+                        <img src="onions.png"
+                        alt="a photo of onions"
+                        class="popular-produce_image">
+                        <button type="button" class="add-to-basket" aria-label="Add onions to basket">Add to basket ↑</button>
+                        <p class="product-name">Red onions</p>
+                        <p class="product-price">36 kr / kg</p>
+                        <p class="weight">0,5 kg</p>
+                    </article>
 
-                <article class="product-card">
-                    <img src="garlic.png"
-                    alt="a photo of garlic"
-                    class="popular-produce_image">
-                    <button type="button" class="add-to-basket" aria-label="Add garlic to basket">Add to basket ↑</button>
-                    <p>Garlic</p>
-                    <p>48 kr / kg</p>
-                    <p class="weight">0,2 kg</p>
-                </article>
+                    <article class="product-card">
+                        <img src="garlic.png"
+                        alt="a photo of garlic"
+                        class="popular-produce_image">
+                        <button type="button" class="add-to-basket" aria-label="Add garlic to basket">Add to basket ↑</button>
+                        <p class="product-name">Garlic</p>
+                        <p class="product-price">48 kr / kg</p>
+                        <p class="weight">0,2 kg</p>
+                    </article>
+                </div>
 
             </section>
 
@@ -121,9 +128,9 @@
 
         <footer aria-label="Site footer">
 
-            <p>FRAM</p>
+            <p  class="footer-logo">FRAM</p>
             <h2>Stay updated</h2>
-            <p>Sign up for our newsletter to be the first to know about new produce or other exciting news!</p>
+            <p class="footer-text">Sign up for our newsletter to be the first to know about new produce or other exciting news!</p>
             <form action="/subscribe" method="POST" class="newsletter-form">
                 <div class="form-field">
                     <label for="first-name">First name</label>
