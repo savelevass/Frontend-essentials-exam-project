@@ -10,7 +10,28 @@
 
     <body>
         <header>
-            <!--navigation-->
+            <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+            <span aria-hidden="true">☰</span>
+            </button>
+
+            <a href="index.html" class="logo">FRAM</a>
+            <a href="products.html" class="cart" aria-label="Shopping busket">0</a>
+            
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation" hidden>
+                
+                <div class="main-meny-header">
+                    <button type="button" class="close-meny-btn" aria-label="Close menu">x</button>
+                    <a href="index.html" class="logo">FRAM</a>
+                </div>
+
+                <ul class="main-meny-links">
+                    <li><a href="products.html">PRODUCTS</a></li>
+                    <li><a href="chat.html">CHAT</a></li>
+                </ul>
+
+                <a href="checkout.html" class="main-meny-checkout">CHECKOUT</a>
+
+            </nav>
         </header>
 
         <main>
@@ -23,7 +44,7 @@
             </section>
 
             <section class="shop-selection">
-                <h2>Shop out seasonal selection</h2>
+                <h2>Shop our seasonal selection</h2>
                 <p>Updated every week</p>
                 <img src="shop_selection.png" 
                 alt="A photo of fresh vegetables in a basket" 
@@ -115,7 +136,7 @@
                 </div>
                 
                 <div class="form-field">
-                    <label for="email">Email adress</label>
+                    <label for="email">Email address</label>
                     <input 
                     type="email" 
                     id="email" 
