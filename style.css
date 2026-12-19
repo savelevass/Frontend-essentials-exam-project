@@ -577,3 +577,43 @@ footer h2 {
     display: none;
 }
 
+/*products page*/
+
+.products-page main {
+    background-color:  #F7F2DE;
+}
+
+.products {
+    padding: 64px 42px;
+    border-bottom: 1px solid #0B0A08;
+}
+
+.produce-page {
+    margin: 0 0 24px 0;
+}
+
+.products-intro {
+    max-width: 591px;
+    margin: 0 0 48px 0;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 28px 2%;
+}
+
+.products-grid .product-card {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 32%;
+}
+
+.products-grid .popular-produce-image {
+    height: 398px;
+}
+
+.products-grid .add-to-basket {
+    top: 344px;
+}
