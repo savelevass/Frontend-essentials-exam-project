@@ -17,6 +17,7 @@
 }
 
 * { box-sizing: border-box;}
+
 html {
     scroll-behavior: smooth;
 }
@@ -54,9 +55,10 @@ body {
 
 .hero p{
     font-size: 36px;
-    font-weight: 400px;
+    font-weight: 400;
     text-transform: uppercase;
     color: #FFFFFF;
+    margin: 0;
 }
 
 h1, h2 {
@@ -176,8 +178,8 @@ header {
     top: 0;
     left: 0;
     width: 440px;
-    height: 891px;
-    max-height: 100vh;
+    max-width: 100%;
+    height: 100vh;
     z-index: 200;
     background-color: #008F51;
     display: flex;
@@ -200,6 +202,7 @@ header {
     color: #0B0A08;
     cursor: pointer;
     padding: 0;
+    border: none;
 }
 
 .close-meny-btn:hover {
@@ -246,6 +249,7 @@ header {
     text-decoration: none;
     padding: 10px 16px; 
     border-radius: 8px;
+    cursor: pointer;
 }   
 
 .button-red:hover {
@@ -256,7 +260,8 @@ header {
 
 .hero {
     position: relative;
-    height: 952px;
+    height: calc(100vh - 72px);
+    min-height: 952px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -292,7 +297,7 @@ header {
     position: relative;
     z-index: 1;
     width: 1px;
-    height: 239px; /* check exact line height in Figma file */
+    height: 239px;
     background-color: #FFFFFF;
 }
 
@@ -305,7 +310,7 @@ header {
 
 .shop-selection,
 .ask-us {
-    flex: 1;
+    flex: 1 1 50%;
     width: 720px;
     padding: 64px 128px;
     gap: 36px;
@@ -340,7 +345,7 @@ header {
 
 .shop-selection p,
 .ask-us p {
-    width: 407px;
+    max-width: 407px;
 }
 
 .shop-selection .button-red,
@@ -396,11 +401,6 @@ header {
     padding: 48px 0;
 }
 
-.text-link {
-    color: #0B0A08;
-    display: inline-block;
-}
-
 .how-it-works p {
     margin: 0;
 }
@@ -410,3 +410,81 @@ header {
     display: inline-block;
     margin-top: 29px;
 }
+
+/*popular produce*/
+
+.popular-produce {
+    display: flex;
+    flex-direction: column;
+    padding: 64px 42px;
+    gap: 46px;
+}
+
+.popular-produce h2 {
+    align-content: flex-start;
+}
+
+.popular-produce-list {
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+}
+
+.product-card {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    row-gap: 18px;
+}
+
+.popular-produce-list .product-card {
+    flex: 1;
+}
+
+.popular-produce-image {
+    width: 100%;
+    height: 459px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+    margin: 0;
+}
+
+.add-to-basket {
+    position: absolute;
+    top: 405px;
+    right: 18px;
+    background-color: #0B0A08;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 44px;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-to-basket:hover {
+    background-color: #CB1D0B;
+}
+
+.product-name, .product-price {
+    margin: 0;
+}
+
+.weight {
+    flex-basis: 100%;
+    margin: -12px 0 0 0;
+}
+
+.popular-produce-list .product-card {
+    flex: 1;
+}
+
+.popular-produce-list .add-to-basket {
+    top: 407px;
+}
+
+
