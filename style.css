@@ -27,7 +27,9 @@ body {
     margin: 0;
 }
 
+
 /*typography*/
+
 
 body {
     font-family: "Arimo", sans-serif;
@@ -104,7 +106,9 @@ h3 {
     font-size: 24px;
 }
 
+
 /*navigation*/
+
 
 header {
     position: sticky;
@@ -146,7 +150,9 @@ header {
     background-color: #008F51;
 }
 
+
 /*accessibility helpers*/
+
 
 .visually-hidden {
     position: absolute;
@@ -173,7 +179,9 @@ header {
     left: 10px;
 }
 
+
 /*slide-out meny*/
+
 
 .main-nav[hidden] {
     display: none;
@@ -243,7 +251,9 @@ header {
     padding-bottom: 64px;
 }
 
+
 /*buttons*/
+
 
 .button-red {
     display: block;
@@ -262,7 +272,9 @@ header {
     background-color: #A60F00;
 }
 
+
 /*hero-section*/
+
 
 .hero {
     position: relative;
@@ -307,7 +319,9 @@ header {
     background-color: #FFFFFF;
 }
 
+
 /*promo grid*/
+
 
 .promo-grid {
     display: flex;
@@ -361,6 +375,7 @@ header {
 
 
 /*how it works section*/
+
 
 .how-it-works {
     background-color: #F7F2DE;
@@ -417,7 +432,9 @@ header {
     margin-top: 29px;
 }
 
+
 /*popular produce*/
+
 
 .popular-produce {
     display: flex;
@@ -493,7 +510,9 @@ header {
     top: 407px;
 }
 
+
 /*footer*/
+
 
 footer {
     background-color: #CB1D0B;
@@ -577,7 +596,9 @@ footer h2 {
     display: none;
 }
 
+
 /*products page*/
+
 
 .products-page main {
     background-color:  #F7F2DE;
@@ -617,3 +638,56 @@ footer h2 {
 .products-grid .add-to-basket {
     top: 344px;
 }
+
+
+/*map section*/
+
+
+.map {
+    display: flex;
+    align-items: stretch;
+}
+
+.map h2 {
+    width: 475px;
+    flex-shrink: 0;
+    border-right: 1px solid #0B0A08;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 42px;
+    margin: 0;
+}
+
+.map-status {
+    margin: 0;
+    text-align: center;
+}
+
+.map-status:empty {
+    display: none;
+}
+
+.farm-map {
+    flex-grow: 1;
+    height: 529px;
+    margin: 64px; /* CHANGED: removed max-width: 826px so left and right 64px margins are always equal */
+    border: 1px solid #0B0A08;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.farms-list {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+
+/*chat*/
+
+
