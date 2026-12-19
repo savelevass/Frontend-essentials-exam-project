@@ -180,6 +180,15 @@ header {
     left: 10px;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #0B0A08;
+    outline-offset: 2px;
+}
+
 
 /*slide-out meny*/
 
