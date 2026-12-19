@@ -216,8 +216,12 @@ textarea:focus-visible,
     padding: 16px 32px;
     border-bottom: 1px solid #0B0A08;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+}
+
+.main-meny-header .logo {
+    margin: 0 auto;
+    padding-right: 24px;
 }
 
 .close-meny-btn {
@@ -235,9 +239,9 @@ textarea:focus-visible,
 
 .main-meny-links {
     list-style-type: none;
-    margin: 0;
+    margin: 0 0 auto 0;
     gap: 10px;
-    padding-top: 128px;
+    padding: 64px 0 0 0;
     display: flex;
     flex-direction: column;
     align-items: center;
