@@ -820,3 +820,228 @@ footer h2 {
     background-color: #A60F00;
 }
 
+
+/*mobile*/
+
+@media (max-width: 600px) {
+
+/*typography*/
+
+.hero h1 {
+    font-size: 75px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+.section-subtitle {
+    font-size: 18px;
+}
+
+.product-name, .product-price {
+    font-size: 22px;
+}
+
+.weight {
+    font-size: 16px;
+}
+
+.hero p {
+    font-size: 24px;
+}
+
+
+.footer-text {
+    font-size: 16px;
+}
+
+.products h1 {
+    font-size: 24px;
+}
+
+/*slide-out meny*/
+
+.main-nav {
+    width: 100%;
+    height: 671px;
+}
+
+.main-meny-links a, .main-meny-checkout {
+    font-size: 24px;
+}
+
+/*hero section*/
+
+.hero {
+    min-height: 0;
+    padding: 80px 18px;
+    gap: 10px;
+}
+
+.hero-line {
+    height: 239px;
+    flex-shrink: 0;
+}
+
+/*promo grid*/
+
+.shop-selection, .ask-us {
+    flex-basis: 100%;
+    width: 100%;
+    padding: 64px 18px;
+    gap: 40px;
+}
+
+.shop-selection {
+    border-right: none;
+}
+
+.shop-selection-image, .ask-us-image {
+    height: 321px;
+    width: 100%;
+}
+
+/*how it works*/
+
+.how-it-works {
+    flex-direction: column;
+}
+
+.how-it-works-title {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #0B0A08;
+    padding: 64px 18px;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.how-it-works-list {
+    width: 100%;
+}
+
+.how-it-works-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 40px 18px;
+}
+
+.how-it-works h3 {
+    max-width: 100%;
+}
+
+.how-it-works-text {
+    max-width: 100%;
+    padding: 0;
+}
+
+/*popular produce*/
+
+.popular-produce {
+    padding: 64px 18px;
+    gap: 46px;
+}
+
+.popular-produce-list {
+    overflow-x: auto;
+}
+
+.popular-produce-list .product-card {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 270px;
+}
+
+.popular-produce-list .popular-produce-image {
+    height: 334px;
+}
+
+.popular-produce-list .add-to-basket {
+    top: 280px;
+}
+
+/*footer*/
+
+footer {
+    padding: 64px 18px 42px 18px;
+    gap: 34px;
+}
+
+.footer-logo {
+    padding-bottom: 34px;
+}
+
+/*products page*/
+
+.products {
+    padding: 64px 18 px;
+    gap: 46px;
+}
+
+.products-grid {
+    gap: 28px;
+}
+
+.products-grid .product-card {
+    flex-basis: 100%;
+}
+
+.products-grid .popular-produce-image {
+    height: 250px;
+}
+
+.products-grid .add-to-basket {
+    top: 196px;
+}
+
+/*map section*/
+
+.map {
+    flex-direction: column;
+    padding: 48px 0;
+    gap: 0;
+}
+
+.map h2 {
+    width: 100%;
+    padding: 0 42px;
+}
+
+.farm-map {
+    width: auto;
+    height: 449px;
+    margin: 24px 18px;
+}
+
+/*chat*/
+
+.chat-page main {
+    padding: 0;
+    background-color: #FFFFFF;
+    align-items: stretch;
+}
+
+.chat-page .hero-image {
+    display: none;
+}
+
+.chat-container {
+    max-width: 100%;
+    height: auto;
+    flex-grow: 1;
+    border-radius: 0;
+    padding: 24px 18px;
+    gap: 18px;
+}
+
+.chat-bot-message {
+    max-width: 248px;
+}
+
+.chat-user-message {
+    max-width: 311px;
+}
+
+}
