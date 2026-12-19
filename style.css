@@ -604,6 +604,12 @@ footer h2 {
     display: none;
 }
 
+footer input:focus-visible,
+footer button:focus-visible {
+    outline: 1px solid #FFFFFF;
+    outline-offset: 2px;
+}
+
 
 /*products page*/
 

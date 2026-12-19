@@ -27,3 +27,28 @@ if (menuBtn && closeMenuBtn && mainNav) {
     });
 }
 
+/*newsletter*/
+
+const newsletterForm = document.querySelector(".newsletter-form");
+
+if (newsletterForm) {
+    newsletterForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const firstNameInput = newsletterForm.querySelector("#first-name");
+        const emailInput = newsletterForm.querySelector("#email");
+        let statusMessage = newsletterForm.querySelector(".form-status");
+
+        if (!statusMessage) {
+            statusMessage = document.createElement("p");
+            statusMessage.className = "form-status";
+            statusMessage.setAttribute("role", "status");
+            statusMessage.setAttribute("aria-live", "polite");
+            newsletterForm.appendChild(statusMessage);
+        }
+
+        statusMessage.textContent = "Thank you, " + firstNameInput.value.trim() + "! You are subscribed.";
+        firstNameInput.value = "";
+        emailInput.value = "";
+    });
+}
