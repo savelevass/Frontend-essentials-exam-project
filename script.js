@@ -52,3 +52,25 @@ if (newsletterForm) {
         emailInput.value = "";
     });
 }
+
+/* partnering farms map */
+
+const mapElement = document.querySelector("#farm-map");
+
+if (mapElement) {
+    
+    /*Coordinates for Braastad Gaard, Oppdalslinna 242, 2740 Roa, Norway*/
+    const lat = 60.2896;
+    const lon = 10.6258;
+
+    const map = L.map("farm-map").setView([lat, lon], 13);
+
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    L.marker([lat, lon])
+        .addTo(map)
+        .bindPopup("<strong>Braastad Gaard</strong><br>Oppdalslinna 242, 2740 Roa, Norway")
+        .openPopup();
+}
