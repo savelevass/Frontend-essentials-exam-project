@@ -835,6 +835,80 @@ footer button:focus-visible {
 }
 
 
+/*tablet*/
+
+@media (max-width: 1024px) {
+
+/*map section*/
+
+.map {
+    flex-direction: column;
+    padding: 48px 0;
+    gap: 0;
+}
+
+.map h2 {
+    width: 100%;
+    padding: 0 42px;
+    border-right: none;
+}
+
+.farm-map {
+    width: auto;
+    height: 449px;
+    margin: 24px 18px;
+}
+
+/*popular produce*/
+
+.popular-produce {
+    padding: 64px 18px;
+    gap: 46px;
+}
+
+.popular-produce-list {
+    overflow-x: auto;
+}
+
+.popular-produce-list .product-card {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 270px;
+}
+
+.popular-produce-list .popular-produce-image {
+    height: 334px;
+}
+
+.popular-produce-list .add-to-basket {
+    top: 280px;
+}
+
+/*products page*/
+
+.products {
+    padding: 64px 18px;
+    gap: 46px;
+}
+
+.products-grid {
+    gap: 28px;
+}
+
+.products-grid .product-card {
+    flex-basis: 100%;
+}
+
+.products-grid .popular-produce-image {
+    height: 250px;
+}
+
+.products-grid .add-to-basket {
+    top: 196px;
+}
+
+}
+
 /*mobile*/
 
 @media (max-width: 600px) {
@@ -873,6 +947,7 @@ h2 {
 .products h1 {
     font-size: 24px;
 }
+
 
 /*slide-out meny*/
 
