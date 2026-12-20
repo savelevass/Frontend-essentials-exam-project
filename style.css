@@ -813,6 +813,10 @@ footer button:focus-visible {
     resize: none;
 }
 
+.chat-form textarea:focus-visible { 
+    outline: 1px solid #008F51; 
+    outline-offset: 1; }
+
 .chat-form textarea::placeholder {
     color: #0B0A08;
 }
