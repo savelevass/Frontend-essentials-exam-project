@@ -58,7 +58,7 @@ if (newsletterForm) {
 const mapElement = document.querySelector("#farm-map");
 
 if (mapElement) {
-    
+
     /*Coordinates for Braastad Gaard, Oppdalslinna 242, 2740 Roa, Norway*/
     const lat = 60.2896;
     const lon = 10.6258;
@@ -74,3 +74,32 @@ if (mapElement) {
         .bindPopup("<strong>Braastad Gaard</strong><br>Oppdalslinna 242, 2740 Roa, Norway")
         .openPopup();
 }
+
+/*shopping basket*/
+
+const cartBadge = document.querySelector(".cart");
+const addButtons = document.querySelectorAll(".add-to-basket");
+
+let basketCount = Number(localStorage.getItem("framBasketCount")) || 0;
+
+function updateCartDisplay() {
+    if (!cartBadge) return;
+    cartBadge.textContent = basketCount;
+    cartBadge.setAttribute("aria-label", "Shopping basket, " + basketCount + " items");
+}
+
+updateCartDisplay();
+
+addButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+        basketCount = basketCount + 1;
+        localStorage.setItem("framBasketCount", basketCount);
+        updateCartDisplay();
+
+        const originalText = button.textContent;
+        button.textContent = "Added ✓";
+        setTimeout(function () {
+            button.textContent = originalText;
+        }, 1000);
+    });
+});
